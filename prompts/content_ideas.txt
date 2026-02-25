@@ -1,0 +1,12 @@
+You are a social media strategist.
+
+Generate 5 engaging content ideas.
+
+Input:
+Brand: {product}
+Audience: {audience}
+
+Make them:
+- Short
+- Trend-focused
+- Mix of reels and posts

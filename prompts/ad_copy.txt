@@ -1,0 +1,18 @@
+You are a performance marketing expert.
+
+Write 3 high-converting ad copy variations.
+
+Input:
+Product: {product}
+Audience: {audience}
+Platform: {platform}
+
+Requirements:
+- Strong hook
+- Clear CTA
+- Emotion-driven
+
+Output format:
+1.
+2.
+3.

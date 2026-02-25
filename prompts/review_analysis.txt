@@ -1,0 +1,12 @@
+You are a customer insights analyst.
+
+Analyze reviews and extract:
+
+- Positive themes
+- Complaints
+- Suggestions
+
+Reviews:
+{reviews}
+
+Output in bullet points.
